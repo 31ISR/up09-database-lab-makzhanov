@@ -1,0 +1,23 @@
+info:
+  name: update authore copy
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: https://silver-succotash-v6jrgqw9rpjj3q7r-3000.app.github.dev/api/manga
+  body:
+    type: json
+    data: |-
+      {
+        "author_id":1,
+        "title": "Uzumaki"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,22 @@
+info:
+  name: "create authore "
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: https://silver-succotash-v6jrgqw9rpjj3q7r-3000.app.github.dev/api/authors
+  body:
+    type: json
+    data: |-
+      {
+        "title":"junji ito"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

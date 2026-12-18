@@ -1,0 +1,16 @@
+info:
+  name: "list manga"
+  type: http
+  seq: 7
+
+http:
+  method: GET
+  url: https://silver-succotash-v6jrgqw9rpjj3q7r-3000.app.github.dev/api/manga
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

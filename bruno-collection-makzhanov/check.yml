@@ -1,5 +1,5 @@
 info:
-  name: "check "
+  name: "check"
   type: http
   seq: 1
 

@@ -1,5 +1,5 @@
 info:
-  name: update authore
+  name: "update authore"
   type: http
   seq: 5
 
@@ -10,7 +10,7 @@ http:
     type: json
     data: |-
       {
-        "title":"junji ito(1)"
+        "title": "junji ito(1)"
       }
   auth: inherit
 

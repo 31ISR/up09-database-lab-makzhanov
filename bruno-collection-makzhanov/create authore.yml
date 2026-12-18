@@ -1,5 +1,5 @@
 info:
-  name: "create authore "
+  name: "create authore"
   type: http
   seq: 2
 
@@ -10,7 +10,7 @@ http:
     type: json
     data: |-
       {
-        "title":"junji ito"
+        "title": "junji ito"
       }
   auth: inherit
 

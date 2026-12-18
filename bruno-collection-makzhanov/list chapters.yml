@@ -1,0 +1,16 @@
+info:
+  name: "list chapters"
+  type: http
+  seq: 11
+
+http:
+  method: GET
+  url: https://silver-succotash-v6jrgqw9rpjj3q7r-3000.app.github.dev/api/chapters
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,22 @@
+info:
+  name: "update authore"
+  type: http
+  seq: 5
+
+http:
+  method: PATCH
+  url: https://silver-succotash-v6jrgqw9rpjj3q7r-3000.app.github.dev/api/authors/1
+  body:
+    type: json
+    data: |-
+      {
+        "title": "junji ito(1)"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

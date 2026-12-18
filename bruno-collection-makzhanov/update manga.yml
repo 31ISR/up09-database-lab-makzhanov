@@ -1,0 +1,23 @@
+info:
+  name: "update manga"
+  type: http
+  seq: 9
+
+http:
+  method: PATCH
+  url: https://silver-succotash-v6jrgqw9rpjj3q7r-3000.app.github.dev/api/manga/1
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Uzumaki (1)",
+        "done": true
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
